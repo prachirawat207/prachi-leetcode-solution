@@ -51,6 +51,7 @@
 | [0162-find-peak-element](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0162-find-peak-element) |
 | [0200-number-of-islands](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0200-number-of-islands) |
 | [0268-missing-number](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0283-move-zeroes) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0542-01-matrix](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0542-01-matrix) |
 | [0704-binary-search](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0704-binary-search) |
@@ -106,6 +107,7 @@
 | [0005-longest-palindromic-substring](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0151-reverse-words-in-a-string) |
+| [0283-move-zeroes](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0283-move-zeroes) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Stack
 |  |
