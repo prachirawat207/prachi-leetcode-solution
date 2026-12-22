@@ -57,6 +57,7 @@
 | [0542-01-matrix](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0542-01-matrix) |
 | [0704-binary-search](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0704-binary-search) |
 | [0721-accounts-merge](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0721-accounts-merge) |
+| [0904-fruit-into-baskets](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0904-fruit-into-baskets) |
 | [0994-rotting-oranges](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0994-rotting-oranges) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1020-number-of-enclaves](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/1020-number-of-enclaves) |
@@ -92,6 +93,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0721-accounts-merge) |
+| [0904-fruit-into-baskets](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0904-fruit-into-baskets) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -329,6 +331,7 @@
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0209-minimum-size-subarray-sum) |
+| [0904-fruit-into-baskets](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0904-fruit-into-baskets) |
 ## Prefix Sum
 |  |
 | ------- |
