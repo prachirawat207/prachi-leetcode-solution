@@ -27,6 +27,7 @@
 | [0205-isomorphic-strings](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0208-implement-trie-prefix-tree) |
 | [0242-valid-anagram](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0242-valid-anagram) |
+| [0424-longest-repeating-character-replacement](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0721-accounts-merge](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0721-accounts-merge) |
 | [1021-remove-outermost-parentheses](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/1021-remove-outermost-parentheses) |
@@ -92,6 +93,7 @@
 | [0242-valid-anagram](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0268-missing-number) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0424-longest-repeating-character-replacement](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0451-sort-characters-by-frequency) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0721-accounts-merge](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0721-accounts-merge) |
@@ -334,6 +336,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0209-minimum-size-subarray-sum) |
+| [0424-longest-repeating-character-replacement](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/prachirawat207/prachi-leetcode-solution/tree/master/0904-fruit-into-baskets) |
 ## Prefix Sum
 |  |
